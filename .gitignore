@@ -1,0 +1,25 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Dataset (downloaded at runtime via kagglehub, do not commit) ---
+*.csv
+data/
+creditcard.csv
+
+# --- Generated plots (regenerated on each notebook run) ---
+convergence_comparison.png
+confusion_matrices.png
+feature_importance.png
+
+# --- IDEs & OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
